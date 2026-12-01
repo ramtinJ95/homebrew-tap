@@ -1,8 +1,8 @@
 class Macarchy < Formula
   desc "Theme-driven macOS environment"
   homepage "https://github.com/ramtinJ95/macarchy"
-  url "https://github.com/ramtinJ95/macarchy/releases/download/v0.18.2/macarchy-0.18.2-arm64-apple-darwin.tar.gz"
-  sha256 "9b1b9fd4fcbb8013bf668fe3a694a25191e6c61e2b39ae3dadefd45ce2da6cca"
+  url "https://github.com/ramtinJ95/macarchy/releases/download/v0.19.0/macarchy-0.19.0-arm64-apple-darwin.tar.gz"
+  sha256 "2de39ba050f9afa26940b08e27a1a49b367c8101cfaf692452640624ea6be6ba"
   license "MIT"
 
   depends_on arch: :arm64
